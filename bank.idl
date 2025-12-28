@@ -1,0 +1,7 @@
+module BankApp {
+    interface Account {
+        float checkBalance();
+        void deposit(in float amount);
+        string withdraw(in float amount);
+    };
+};
