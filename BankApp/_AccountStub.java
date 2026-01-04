@@ -81,7 +81,7 @@ public class _AccountStub extends org.omg.CORBA.portable.ObjectImpl implements B
   private void readObject (java.io.ObjectInputStream s) throws java.io.IOException
   {
      String str = s.readUTF ();
-     com.sun.corba.se.impl.orbutil.IORCheckImpl.check(str, "BankApp._AccountStub");
+     //com.sun.corba.se.impl.orbutil.IORCheckImpl.check(str, "BankApp._AccountStub");
      String[] args = null;
      java.util.Properties props = null;
      org.omg.CORBA.ORB orb = org.omg.CORBA.ORB.init (args, props);
