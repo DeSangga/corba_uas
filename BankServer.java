@@ -10,6 +10,12 @@ import BankApp.AccountHelper;
 public class BankServer {
     public static void main(String args[]) {
         try {
+        System.out.println("==============================================");
+        System.out.println("   SERVER BANK SYSTEM - STARTED");
+        System.out.println("   Nama: I Gede Sangga Buana Putra");
+        System.out.println("   NIM : 2205551130");
+        System.out.println("==============================================");
+
             // 1. Inisialisasi ORB
             ORB orb = ORB.init(args, null);
 
